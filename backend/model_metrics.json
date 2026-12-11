@@ -1,0 +1,67 @@
+{
+  "accuracy": 100.0,
+  "classes": [
+    "Brute Force",
+    "DoS/DDoS",
+    "Normal",
+    "Port Scan"
+  ],
+  "confusion_matrix": [
+    [
+      96,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      153,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      600,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      151
+    ]
+  ],
+  "feature_importance": {
+    "protocol": 0.0018,
+    "dst_port": 0.1147,
+    "duration": 0.2286,
+    "packet_count": 0.1739,
+    "byte_count": 0.1553,
+    "bytes_per_sec": 0.0795,
+    "packets_per_sec": 0.101,
+    "failed_logins": 0.1451
+  },
+  "classification_report": {
+    "Brute Force": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0
+    },
+    "DoS/DDoS": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0
+    },
+    "Normal": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0
+    },
+    "Port Scan": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0
+    }
+  }
+}
